@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "https://filebangatgan.kr/gif/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "destination": "https://filebangatgan.kr/gif/:path*",
+      "permanent": true
+    }
+  ]
+}
